@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boceto Simple</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #ffffff;
+      font-family: "Courier New", Courier, monospace;
+    }
+
+    .poster {
+      position: relative;
+      width: min(90vw, 800px);
+      aspect-ratio: 1 / 1;
+      background: #ffffff;
+    }
+
+    .text {
+      position: absolute;
+      top: 24%;
+      left: 22%;
+      width: 62%;
+      font-size: clamp(11px, 1.8vw, 15px);
+      line-height: 1.2;
+      color: #181818;
+      z-index: 2;
+    }
+
+    .line {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .line-4 {
+      justify-content: flex-start;
+      gap: 24%;
+    }
+
+    .line-4 .ocean {
+      margin-left: auto;
+    }
+
+    svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <section class="text">
+      <div class="line">
+        <span>This</span><span>is</span><span>a</span><span>room</span><span>where</span><span>self-awareness</span><span>is</span><span>placed</span>
+      </div>
+      <div class="line">
+        <span>It</span><span>covers</span><span>more</span><span>than</span><span>70%</span><span>of</span><span>my</span><span>surface</span>
+      </div>
+      <div class="line">
+        <span>Yet</span><span>over</span><span>80%</span><span>of</span><span>the</span><span>space</span><span>remains</span><span>unexplored</span>
+      </div>
+      <div class="line line-4">
+        <span>Just</span><span>like</span><span>the</span><span class="ocean">OCEAN</span>
+      </div>
+      <div class="line">
+        <span>So,</span><span>i'm</span><span>currently</span><span>unable</span><span>to</span><span>describe</span><span>or</span><span>define</span><span>it</span>
+      </div>
+    </section>
+
+    <svg viewBox="0 0 1000 1000">
+      <!-- Planos izquierdos -->
+      <rect x="146" y="85" width="226" height="300" fill="#f5c6c6" fill-opacity="0.8" />
+      <rect x="178" y="382" width="344" height="370" fill="#f5c6c6" fill-opacity="0.75" />
+
+      <!-- Estructura diagonal superior derecha -->
+      <circle cx="828" cy="392" r="96" fill="none" stroke="#e04738" stroke-width="34" />
+      <polygon points="832,382 862,406 588,754 558,730" fill="#e04738" />
+      <polygon points="734,507 764,531 588,754 558,730" fill="#f2a2a8" />
+      <polygon points="534,742 560,762 524,776" fill="#f2a2a8" />
+      <polygon points="562,764 584,780 564,794" fill="#e04738" />
+      <polygon points="732,638 752,653 676,752 656,737" fill="#f2a2a8" />
+      <polygon points="776,652 795,666 726,756 707,742" fill="#e04738" />
+
+      <!-- Conjunto inferior -->
+      <rect x="256" y="704" width="128" height="22" fill="#162322" />
+      <rect x="134" y="758" width="328" height="34" fill="#1749b8" />
+      <circle cx="520" cy="742" r="98" fill="none" stroke="#e89bc7" stroke-width="32" />
+      <circle cx="614" cy="806" r="76" fill="#162322" />
+    </svg>
+  </main>
+</body>
+</html>
